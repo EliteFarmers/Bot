@@ -48,9 +48,9 @@ async function OnCommandInteraction(interaction: ChatInputCommandInteraction | C
 		if (interaction.entitlements.size > 0) {
 			const { data: settings } = await FetchUserSettings(interaction.user.id).catch(() => ({ data: undefined }));
 
-			command.execute(interaction, settings);
+			await command.execute(interaction, settings);
 		} else {
-			command.execute(interaction);
+			await command.execute(interaction);
 		}
 	} catch (error) {
 		Sentry.captureException(error);
@@ -78,9 +78,9 @@ async function OnButtonInteraction(interaction: ButtonInteraction | StringSelect
 		if (command.fetchSettings && interaction.entitlements.size > 0) {
 			const { data: settings } = await FetchUserSettings(interaction.user.id).catch(() => ({ data: undefined }));
 
-			command.execute(interaction, settings);
+			await command.execute(interaction, settings);
 		} else {
-			command.execute(interaction);
+			await command.execute(interaction);
 		}
 	} catch (error) {
 		Sentry.captureException(error);

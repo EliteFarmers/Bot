@@ -51,7 +51,7 @@ export class CommandGroup implements GroupCommand {
 			return this.selfExecute(interaction, ...args);
 		}
 
-		this.subcommands[category]?.execute(interaction, ...args);
+		return this.subcommands[category]?.execute(interaction, ...args);
 	}
 
 	public autocomplete(interaction: Interaction, ...args: unknown[]) {
