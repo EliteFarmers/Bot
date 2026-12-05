@@ -183,7 +183,7 @@ settings:
 
 overrides:
   typedoc>typescript: ^6.0.3
-  undici@7.29.1: ^7.30.1
+  undici@7.29.1: ^8.0.0
 
 importers:
 
@@ -1781,10 +1781,6 @@ packages:
     resolution: {integrity: sha512-C+UmjyhIX6k9Mtr3VtxoPU6FmxV44MSEX/y/TSJG67OkAAYdrCUyBf9V9WGGejinKm/x3vj9CYCTmF5NV0cq2w==}
     engines: {node: '>=18.17'}
 
-  undici@7.30.5:
-    resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
-    engines: {node: '>=20.18.1'}
-
   undici@8.14.1:
     resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
@@ -2334,7 +2330,7 @@ snapshots:
     dependencies:
       '@scalar/helpers': 0.16.3
       pathe: 2.0.3
-      undici: 7.30.5
+      undici: 8.14.1
       yaml: 2.9.1
 
   '@scalar/json-magic@0.24.2':
@@ -3068,8 +3064,6 @@ snapshots:
   undici-types@8.9.0: {}
 
   undici@6.29.2: {}
-
-  undici@7.30.5: {}
 
   undici@8.14.1: {}
 
