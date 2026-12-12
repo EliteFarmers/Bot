@@ -1,4 +1,4 @@
-FROM node:26.14.0-bookworm
+FROM node:26.15.0-bookworm
 
 RUN npm install -g pnpm@12.26.0
 WORKDIR /app
