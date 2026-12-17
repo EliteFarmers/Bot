@@ -35,7 +35,7 @@
 		"@sentry/node": "^11.23.0",
 		"@sentry/profiling-node": "^11.23.0",
 		"bufferutil": "^4.2.0",
-		"cron": "^4.4.2",
+		"cron": "^5.0.0",
 		"date-fns": "^4.4.0",
 		"discord.js": "^14.28.1",
 		"farming-weight": "^0.17.3",
