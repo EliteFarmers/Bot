@@ -208,8 +208,8 @@ importers:
         specifier: ^4.2.0
         version: 4.2.0
       cron:
-        specifier: ^4.4.2
-        version: 4.4.2
+        specifier: ^5.0.0
+        version: 5.0.0
       date-fns:
         specifier: ^4.4.0
         version: 4.4.0
@@ -1366,8 +1366,8 @@ packages:
   compare-versions@6.1.1:
     resolution: {integrity: sha512-4hm4VPpIecmlg59CHXnRDnqGplJFrbLG4aFEl5vl6cK1u76ws3LLvX7ikFnTDl5vo39sjWD6AaDPYodJp/NNHg==}
 
-  cron@4.4.2:
-    resolution: {integrity: sha512-sXlg/D5CdX7M4q3isDCbBD3XCHXExr3yBFwfZ1xaSe/IUVd3DmsnVzeSRjLlJeohbK+j4UtdKmY9k735RMl5XQ==}
+  cron@5.0.0:
+    resolution: {integrity: sha512-Jpg6T2kOff2VbEWuK23gqYT443RSVJobWyk8yWyR4eVQqiYHA8X8EZjQWLqrM0qXFzs+Na2bgqdJmKlM3fnjAA==}
     engines: {node: '>=18.x'}
 
   cross-spawn@7.1.2:
@@ -1403,6 +1403,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -2627,7 +2628,7 @@ snapshots:
 
   compare-versions@6.1.1: {}
 
-  cron@4.4.2:
+  cron@5.0.0:
     dependencies:
       '@types/luxon': 3.7.6
       luxon: 3.7.2
