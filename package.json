@@ -31,7 +31,7 @@
 	"dependencies": {
 		"@date-fns/utc": "^2.1.1",
 		"@napi-rs/canvas": "^1.2.1",
-		"@sentry/cli": "^3.8.2",
+		"@sentry/cli": "^4.0.0",
 		"@sentry/node": "^11.23.0",
 		"@sentry/profiling-node": "^11.23.0",
 		"bufferutil": "^4.2.0",
